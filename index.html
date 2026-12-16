@@ -1,3 +1,4 @@
+
 <!doctype html>
 <html lang="pt-BR">
 <head>
@@ -12,7 +13,11 @@
 <body>
   <header class="topbar">
     <a class="brand" href="#"><span class="brand-mark">SL</span><span>Smartphone <b>Lab</b></span></a>
-    <nav><a href="#catalogo">Celulares</a><a href="#simulador">Simulador</a><a href="#sobre">Sobre</a></nav>
+    <nav>
+      <a href="#catalogo">Celulares</a>
+      <a href="#simulador">Simulador</a>
+      <a href="#sobre">Sobre</a>
+    </nav>
     <span class="status"><i></i> Projeto em desenvolvimento</span>
   </header>
 
@@ -21,60 +26,209 @@
       <div class="hero-copy">
         <p class="eyebrow">LABORATÓRIO DE DESEMPENHO</p>
         <h1>Conheça o potencial<br><span>do seu smartphone.</span></h1>
-        <p class="hero-text">Explore especificações e experimente uma simulação interativa de desempenho. Os resultados são estimativas, não medições do aparelho real.</p>
-        <div class="hero-actions"><a class="btn primary" href="#simulador">Abrir simulador</a><a class="btn secondary" href="#catalogo">Explorar celulares</a></div>
+        <p class="hero-text">
+          Explore especificações e experimente uma simulação interativa
+          de desempenho. Os resultados são estimativas, não medições reais.
+        </p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#simulador">Abrir simulador</a>
+          <a class="btn secondary" href="#catalogo">Explorar celulares</a>
+        </div>
       </div>
+
       <div class="hero-art" aria-hidden="true">
-        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
         <div class="phone">
           <div class="phone-island"></div>
           <div class="screen-glow"></div>
           <div class="screen-label">SMARTPHONE<br><strong>LAB</strong></div>
           <div class="screen-chip">PERFORMANCE / 01</div>
         </div>
-        <div class="float-card"><span>FPS ESTIMADO</span><strong id="hero-fps">60</strong><small>simulação ilustrativa</small></div>
+        <div class="float-card">
+          <span>FPS ESTIMADO</span>
+          <strong id="hero-fps">60</strong>
+          <small>simulação ilustrativa</small>
+        </div>
       </div>
     </section>
 
     <section class="section" id="catalogo">
-      <div class="section-heading"><div><p class="eyebrow">BASE DE DISPOSITIVOS</p><h2>Explore os celulares</h2></div><span class="count" id="phone-count">3 modelos cadastrados</span></div>
-      <div class="toolbar"><input id="search" type="search" placeholder="Buscar marca ou modelo..." aria-label="Buscar celular"><select id="brand-filter" aria-label="Filtrar por marca"><option value="all">Todas as marcas</option></select></div>
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">BASE DE DISPOSITIVOS</p>
+          <h2>Explore os celulares</h2>
+        </div>
+        <span class="count" id="phone-count">3 modelos cadastrados</span>
+      </div>
+
+      <div class="toolbar">
+        <input id="search" type="search" placeholder="Buscar marca ou modelo..." aria-label="Buscar celular">
+        <select id="brand-filter" aria-label="Filtrar por marca">
+          <option value="all">Todas as marcas</option>
+        </select>
+      </div>
+
       <div class="phone-grid" id="phone-grid"></div>
-      <p class="data-note">As especificações iniciais são uma base demonstrativa. Antes da publicação definitiva, cada dado deverá ser conferido e acompanhado de sua fonte.</p>
+      <p class="data-note">
+        As especificações iniciais são demonstrativas e devem ser verificadas
+        com fontes independentes.
+      </p>
     </section>
 
     <section class="section simulator-section" id="simulador">
-      <div class="section-heading"><div><p class="eyebrow">TESTE INTERATIVO</p><h2>Simulador de desempenho</h2></div><span class="live-pill"><i></i> SIMULAÇÃO</span></div>
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">TESTE INTERATIVO</p>
+          <h2>Simulador de desempenho</h2>
+        </div>
+        <span class="live-pill"><i></i> SIMULAÇÃO</span>
+      </div>
+
       <div class="sim-layout">
         <div class="sim-controls panel">
-          <label>Dispositivo<select id="device-select"></select></label>
-          <label>Tipo de uso<select id="game-select"><option value="light">Jogo leve</option><option value="battle">Battle Royale</option><option value="heavy">Mundo aberto / gráfico pesado</option></select></label>
-          <label>Qualidade gráfica<select id="quality-select"><option value="low">Baixa</option><option value="medium" selected>Média</option><option value="high">Alta</option><option value="ultra">Ultra</option></select></label>
-          <label>Temperatura ambiente <output id="ambient-output">25 °C</output><input id="ambient" type="range" min="15" max="40" value="25"></label>
-          <button class="btn primary full" id="start-btn">▶ Iniciar simulação</button>
-          <button class="btn secondary full" id="reset-btn">↺ Reiniciar</button>
-          <p class="fine-print">Modelo simplificado para fins educativos. Não representa telemetria real nem substitui testes independentes.</p>
+          <label>
+            Dispositivo
+            <select id="device-select"></select>
+          </label>
+
+          <label>
+            Tipo de uso
+            <select id="game-select">
+              <option value="light">Jogo leve</option>
+              <option value="battle">Battle Royale</option>
+              <option value="heavy">Mundo aberto / gráfico pesado</option>
+            </select>
+          </label>
+
+          <label>
+            Qualidade gráfica
+            <select id="quality-select">
+              <option value="low">Baixa</option>
+              <option value="medium" selected>Média</option>
+              <option value="high">Alta</option>
+              <option value="ultra">Ultra</option>
+            </select>
+          </label>
+
+          <label>
+            Temperatura ambiente
+            <output id="ambient-output">25 °C</output>
+            <input id="ambient" type="range" min="15" max="40" value="25">
+          </label>
+
+          <button class="btn primary full" id="start-btn">
+            ▶ Iniciar simulação
+          </button>
+          <button class="btn secondary full" id="reset-btn">
+            ↺ Reiniciar
+          </button>
+
+          <p class="fine-print">
+            Modelo simplificado para fins educativos. Não representa
+            telemetria real nem substitui testes independentes.
+          </p>
         </div>
+
         <div class="sim-results">
           <div class="metrics">
-            <article class="metric panel"><span>FPS estimado</span><strong id="fps">—</strong><small id="fps-status">Aguardando início</small></article>
-            <article class="metric panel"><span>Temperatura estimada</span><strong id="temp">—</strong><small>Temperatura interna simulada</small></article>
-            <article class="metric panel"><span>Bateria estimada</span><strong id="battery">—</strong><small>Consumo aproximado</small></article>
-            <article class="metric panel"><span>Estabilidade</span><strong id="stability">—</strong><small>Consistência de quadros</small></article>
+            <article class="metric panel">
+              <span>FPS estimado</span>
+              <strong id="fps">—</strong>
+              <small id="fps-status">Aguardando início</small>
+            </article>
+
+            <article class="metric panel">
+              <span>Temperatura estimada</span>
+              <strong id="temp">—</strong>
+              <small>Temperatura interna simulada</small>
+            </article>
+
+            <article class="metric panel">
+              <span>Bateria estimada</span>
+              <strong id="battery">—</strong>
+              <small>Consumo aproximado</small>
+            </article>
+
+            <article class="metric panel">
+              <span>Estabilidade</span>
+              <strong id="stability">—</strong>
+              <small>Consistência de quadros</small>
+            </article>
           </div>
+
           <div class="visual-panel panel">
-            <div class="visual-top"><div><span class="eyebrow">CENA DE TESTE</span><h3 id="scene-title">Aguardando simulação</h3></div><span class="scene-tag">3D DEMO</span></div>
-            <div class="scene" id="scene"><div class="sun"></div><div class="mountain m1"></div><div class="mountain m2"></div><div class="ground"></div><div class="player"></div><div class="scene-hud">SMARTPHONE LAB <span>● READY</span></div></div>
-            <div class="load-row"><span>Uso estimado do processador</span><b id="cpu">—</b></div><div class="bar"><i id="cpu-bar"></i></div>
-            <div class="load-row"><span>Uso estimado da GPU</span><b id="gpu">—</b></div><div class="bar"><i id="gpu-bar"></i></div>
+            <div class="visual-top">
+              <div>
+                <span class="eyebrow">CENA DE TESTE</span>
+                <h3 id="scene-title">Aguardando simulação</h3>
+              </div>
+              <span class="scene-tag">3D DEMO</span>
+            </div>
+
+            <div class="scene" id="scene">
+              <div class="sun"></div>
+              <div class="mountain m1"></div>
+              <div class="mountain m2"></div>
+              <div class="ground"></div>
+
+              <div class="game-track"></div>
+              <div class="game-coin"></div>
+              <div class="game-obstacle"></div>
+              <div class="player"></div>
+
+              <div class="scene-hud">
+                SMARTPHONE LAB <span>● READY</span>
+              </div>
+            </div>
+
+            <div class="game-message" id="game-message">
+              Prepare-se para jogar!
+            </div>
+
+            <div class="game-controls">
+              <div class="move-controls">
+                <button class="game-control" id="left-btn" aria-label="Mover para esquerda">◀</button>
+                <button class="game-control" id="right-btn" aria-label="Mover para direita">▶</button>
+              </div>
+              <button class="game-control jump-control" id="jump-btn">
+                PULAR
+              </button>
+            </div>
+
+            <div class="load-row">
+              <span>Uso estimado do processador</span>
+              <b id="cpu">—</b>
+            </div>
+            <div class="bar"><i id="cpu-bar"></i></div>
+
+            <div class="load-row">
+              <span>Uso estimado da GPU</span>
+              <b id="gpu">—</b>
+            </div>
+            <div class="bar"><i id="gpu-bar"></i></div>
           </div>
         </div>
       </div>
     </section>
 
-    <section class="section about" id="sobre"><p class="eyebrow">SOBRE O PROJETO</p><h2>Dados, tecnologia e experimentação.</h2><p>O Smartphone Lab está sendo desenvolvido para reunir fichas técnicas, referências de benchmarks e simulações comparativas. Nesta primeira etapa, o site funciona localmente e usa dados demonstrativos. A próxima etapa conectará uma API e um banco de dados.</p></section>
+    <section class="section about" id="sobre">
+      <p class="eyebrow">SOBRE O PROJETO</p>
+      <h2>Dados, tecnologia e experimentação.</h2>
+      <p>
+        O Smartphone Lab está sendo desenvolvido para reunir fichas técnicas,
+        referências de benchmarks e simulações comparativas. Nesta primeira
+        etapa, o site usa dados demonstrativos. A próxima etapa conectará
+        uma API e um banco de dados.
+      </p>
+    </section>
   </main>
-  <footer><span>© 2026 Smartphone Lab</span><span>Feito para aprender e testar.</span></footer>
+
+  <footer>
+    <span>© 2026 Smartphone Lab</span>
+    <span>Feito para aprender e testar.</span>
+  </footer>
+
   <script src="app.js"></script>
 </body>
 </html>
