@@ -1,0 +1,111 @@
+.scene {
+  perspective: 650px;
+  isolation: isolate;
+  touch-action: pan-y;
+}
+
+.game-track {
+  position: absolute;
+  z-index: 1;
+  left: 22%;
+  right: 22%;
+  bottom: -5%;
+  height: 78%;
+  background: linear-gradient(90deg,#1b3843,#315b55,#1b3843);
+  clip-path: polygon(42% 0,58% 0,100% 100%,0 100%);
+}
+
+.game-coin {
+  position: absolute;
+  z-index: 3;
+  left: 50%;
+  bottom: 43%;
+  font-size: 25px;
+  color: #ffe18a;
+  animation: coinPulse .9s infinite alternate;
+}
+
+.game-obstacle {
+  position: absolute;
+  z-index: 3;
+  left: 65%;
+  bottom: 31%;
+  width: 30px;
+  height: 28px;
+  background: linear-gradient(135deg,#ff9a70,#c64e66);
+  border-radius: 7px;
+}
+
+.player {
+  z-index: 4;
+  left: 50%;
+  width: 22px;
+  height: 49px;
+  transition: left .16s,bottom .16s;
+}
+
+.scene.active .player {
+  animation: playerRun .28s infinite alternate;
+}
+
+.scene.active .game-track {
+  animation: trackMove 1.1s linear infinite;
+}
+
+.game-controls {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin: 12px 0;
+}
+
+.move-controls {
+  display: flex;
+  gap: 8px;
+}
+
+.game-control {
+  min-width: 48px;
+  min-height: 46px;
+  border: 1px solid #3b5576;
+  border-radius: 12px;
+  background: #182943;
+  color: white;
+  font-size: 17px;
+}
+
+.game-control:active {
+  background: #59e1d0;
+  color: #07151b;
+}
+
+.jump-control {
+  min-width: 100px;
+  background: #59e1d0;
+  color: #07151b;
+}
+
+.game-message {
+  position: absolute;
+  z-index: 7;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%,-50%);
+  padding: 9px 13px;
+  background: #0a1425d9;
+  color: white;
+  border-radius: 9px;
+  text-align: center;
+}
+
+@keyframes coinPulse {
+  to { transform: translateY(-8px) scale(1.15); }
+}
+
+@keyframes playerRun {
+  to { transform: translateY(-3px); }
+}
+
+@keyframes trackMove {
+  to { background-position: 0 80px; }
+}
