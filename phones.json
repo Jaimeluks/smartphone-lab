@@ -1,0 +1,32 @@
+[
+  {
+    "id": "iphone15",
+    "brand": "Apple",
+    "name": "iPhone 15",
+    "chip": "A16 Bionic",
+    "gpu": "Apple GPU",
+    "ram": "6 GB",
+    "battery": "3.349 mAh",
+    "status": "demonstration"
+  },
+  {
+    "id": "x5pro",
+    "brand": "Xiaomi",
+    "name": "POCO X5 Pro 5G",
+    "chip": "Snapdragon 778G",
+    "gpu": "Adreno 642L",
+    "ram": "6 / 8 GB",
+    "battery": "5.000 mAh",
+    "status": "demonstration"
+  },
+  {
+    "id": "f5",
+    "brand": "Xiaomi",
+    "name": "POCO F5 5G",
+    "chip": "Snapdragon 7+ Gen 2",
+    "gpu": "Adreno 725",
+    "ram": "8 / 12 GB",
+    "battery": "5.000 mAh",
+    "status": "demonstration"
+  }
+]
